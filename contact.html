@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact Us | SJDM SHS</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div class="logo-area">
+                <div class="logo"><img src="cc.loho.png"></div>
+            <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Courses</a>
+            <a href="contact.html" class="active">Contact Us</a>
+            </nav>
+        </header>
+        <h2 class="h2home">Contact Us</h2><hr>
+    <section class="content">
+    <p><b>Address:</b> San Jose del Monte, Bulacan<br><b>Email:</b>???s<br><b>Phone:</b>wala ako number</p>
+
+<form onsubmit="return validateContact(event)">
+    <input type="text" id="contactName" placeholder="Your Name">
+    <input type="email" id="contactEmail" placeholder="Your Email">
+    <textarea id="contactMsg" placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+    <p id="contactOutput"></p>
+</form>
+</section>
+<footer>
+    <p>&copy; 2026 San Jose del Monte Senior High School</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
